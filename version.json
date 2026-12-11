@@ -1,14 +1,14 @@
 {
     "android":  {
-                    "version":  "0.4.2",
-                    "versionCode":  6,
+                    "version":  "0.4.3",
+                    "versionCode":  7,
                     "files":  {
                                   "universal":  {
-                                                    "url":  "https://github.com/jhonnytec/NovaTV-releases/releases/download/android-0.4.2/NovaTV-0.4.2.apk",
-                                                    "sha256":  "31601bf2f006cc61231663f8e1178b946e245b5b3dc908f60ace7eda345da419",
-                                                    "size":  8365209
+                                                    "url":  "https://github.com/jhonnytec/NovaTV-releases/releases/download/android-0.4.3/NovaTV-0.4.3.apk",
+                                                    "sha256":  "ddb490f6a9b9d7dec9ea54a4c3fb35430d1159704f94d635d1a74bca57687258",
+                                                    "size":  8362302
                                                 }
                               },
-                    "notes":  "Teste de atualização automática"
+                    "notes":  "Lista limpa com 344 canais funcionando"
                 }
 }
