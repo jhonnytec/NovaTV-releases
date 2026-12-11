@@ -1,14 +1,14 @@
 {
     "android":  {
-                    "version":  "0.4.4",
-                    "versionCode":  8,
+                    "version":  "0.4.5",
+                    "versionCode":  9,
                     "files":  {
                                   "universal":  {
-                                                    "url":  "https://github.com/jhonnytec/NovaTV-releases/releases/download/android-0.4.4/NovaTV-0.4.4.apk",
-                                                    "sha256":  "b061cd1a79f707a3fd82230852c409e48bb34df20ce9c39a7146fd513b96f931",
-                                                    "size":  8351642
+                                                    "url":  "https://github.com/jhonnytec/NovaTV-releases/releases/download/android-0.4.5/NovaTV-0.4.5.apk",
+                                                    "sha256":  "a4c3e8428b1cc48bcf7864bf49b6e59530cdc9af5e6f8a3f5ec88dc26da3e4c1",
+                                                    "size":  9163207
                                                 }
                               },
-                    "notes":  "Buffer maior e reconexão automática: o canal volta sozinho quando trava ou a internet oscila."
+                    "notes":  "Logos nos canais e ícone novo do app."
                 }
 }
