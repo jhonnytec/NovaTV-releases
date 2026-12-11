@@ -1,14 +1,14 @@
 {
     "android":  {
-                    "version":  "0.4.3",
-                    "versionCode":  7,
+                    "version":  "0.4.4",
+                    "versionCode":  8,
                     "files":  {
                                   "universal":  {
-                                                    "url":  "https://github.com/jhonnytec/NovaTV-releases/releases/download/android-0.4.3/NovaTV-0.4.3.apk",
-                                                    "sha256":  "ddb490f6a9b9d7dec9ea54a4c3fb35430d1159704f94d635d1a74bca57687258",
-                                                    "size":  8362302
+                                                    "url":  "https://github.com/jhonnytec/NovaTV-releases/releases/download/android-0.4.4/NovaTV-0.4.4.apk",
+                                                    "sha256":  "b061cd1a79f707a3fd82230852c409e48bb34df20ce9c39a7146fd513b96f931",
+                                                    "size":  8351642
                                                 }
                               },
-                    "notes":  "Lista limpa com 344 canais funcionando"
+                    "notes":  "Buffer maior e reconexão automática: o canal volta sozinho quando trava ou a internet oscila."
                 }
 }
