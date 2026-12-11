@@ -1,14 +1,14 @@
 {
     "android":  {
-                    "version":  "0.4.5",
-                    "versionCode":  9,
+                    "version":  "0.4.6",
+                    "versionCode":  10,
                     "files":  {
                                   "universal":  {
-                                                    "url":  "https://github.com/jhonnytec/NovaTV-releases/releases/download/android-0.4.5/NovaTV-0.4.5.apk",
-                                                    "sha256":  "a4c3e8428b1cc48bcf7864bf49b6e59530cdc9af5e6f8a3f5ec88dc26da3e4c1",
-                                                    "size":  9163207
+                                                    "url":  "https://github.com/jhonnytec/NovaTV-releases/releases/download/android-0.4.6/NovaTV-0.4.6.apk",
+                                                    "sha256":  "ad3acc63201d881ed4a358110fc978f84ce0c13c032497b6f3ec4120b227b823",
+                                                    "size":  9309945
                                                 }
                               },
-                    "notes":  "Logos nos canais e ícone novo do app."
+                    "notes":  "Nova tela Sobre, no padrão dos apps JhonathanBoss."
                 }
 }
