@@ -1,14 +1,14 @@
 {
     "android":  {
-                    "version":  "0.4.6",
-                    "versionCode":  10,
+                    "version":  "0.4.7",
+                    "versionCode":  11,
                     "files":  {
                                   "universal":  {
-                                                    "url":  "https://github.com/jhonnytec/NovaTV-releases/releases/download/android-0.4.6/NovaTV-0.4.6.apk",
-                                                    "sha256":  "ad3acc63201d881ed4a358110fc978f84ce0c13c032497b6f3ec4120b227b823",
-                                                    "size":  9309945
+                                                    "url":  "https://github.com/jhonnytec/NovaTV-releases/releases/download/android-0.4.7/NovaTV-0.4.7.apk",
+                                                    "sha256":  "b9bfacb3f11cc737a657149bb8a6ff3b0038ecca58ad1d64c7396d31a8b43766",
+                                                    "size":  9326347
                                                 }
                               },
-                    "notes":  "Nova tela Sobre, no padrão dos apps JhonathanBoss."
+                    "notes":  "Sincronização da lista: mostra canais lentos e fora do ar, e as setas pulam os que estão fora. Troca de canal mais leve."
                 }
 }
