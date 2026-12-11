@@ -1,0 +1,14 @@
+{
+    "android":  {
+                    "version":  "0.4.0",
+                    "versionCode":  4,
+                    "files":  {
+                                  "universal":  {
+                                                    "url":  "https://github.com/jhonnytec/NovaTV-releases/releases/download/android-0.4.0/NovaTV-0.4.0.apk",
+                                                    "sha256":  "929fc694abb864b8a8bf8829ab83fabaffa06e5007e253bb5457af46e209220a",
+                                                    "size":  8351627
+                                                }
+                              },
+                    "notes":  "Nova identidade visual (mesma família do NovaIDM), atualização automática pelo próprio app, troca de canal pelas setas e controle só no OK."
+                }
+}
