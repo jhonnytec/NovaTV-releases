@@ -13,5 +13,3 @@ https://fpa-gateway.tvcultura.com.br:8181/memfs/606caef0-a290-413d-9f1f-8fcdb3a7
 https://streaming.procergs.com.br:8443/tve/stve/playlist.m3u8
 #EXTINF:-1 tvg-id="RedeMinas.br" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ad/Logo_da_Rede_Minas.svg/330px-Logo_da_Rede_Minas.svg.png" group-title="Educativos",Rede Minas
 https://8hzcavccys.zoeweb.tv/redeminas/ngrp:redeminas_all/playlist.m3u8
-#EXTINF:-1 tvg-id="AmazonSat.br" group-title="Regionais",Amazon Sat
-https://amazonsat.brasilstream.com.br/hls/amazonsat/index.m3u8
