@@ -1,14 +1,14 @@
 {
     "android":  {
-                    "version":  "0.4.13",
-                    "versionCode":  17,
+                    "version":  "0.4.14",
+                    "versionCode":  18,
                     "files":  {
                                   "universal":  {
-                                                    "url":  "https://github.com/jhonnytec/NovaTV-releases/releases/download/android-0.4.13/NovaTV-0.4.13.apk",
-                                                    "sha256":  "ae4966384399ec2b9908a808d5c0da2e03dd2548fbda326f66277cf326e0505e",
-                                                    "size":  9342858
+                                                    "url":  "https://github.com/jhonnytec/NovaTV-releases/releases/download/android-0.4.14/NovaTV-0.4.14.apk",
+                                                    "sha256":  "457c43e56be2ea1956175373d059825ad0385db378ef84653fc7d278c49a23cc",
+                                                    "size":  9342857
                                                 }
                               },
-                    "notes":  "Lista M3U agora é só por arquivo: em Avançado \u003e Lista M3U, \u0027Abrir arquivo do aparelho\u0027 abre o gerenciador de arquivos da TV box para escolher o .m3u."
+                    "notes":  "Agora dá para usar mouse e toque nos botões e canais. Os canais do NovaTV passam a vir do repositório: a lista atualiza sozinha, sem precisar de versão nova."
                 }
 }
