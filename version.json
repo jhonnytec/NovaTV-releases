@@ -1,14 +1,14 @@
 {
     "android":  {
-                    "version":  "0.4.7",
-                    "versionCode":  11,
+                    "version":  "0.4.8",
+                    "versionCode":  12,
                     "files":  {
                                   "universal":  {
-                                                    "url":  "https://github.com/jhonnytec/NovaTV-releases/releases/download/android-0.4.7/NovaTV-0.4.7.apk",
-                                                    "sha256":  "b9bfacb3f11cc737a657149bb8a6ff3b0038ecca58ad1d64c7396d31a8b43766",
-                                                    "size":  9326347
+                                                    "url":  "https://github.com/jhonnytec/NovaTV-releases/releases/download/android-0.4.8/NovaTV-0.4.8.apk",
+                                                    "sha256":  "db8a978b9cf498d53c58243c5c2981ca8e4ad0a827eb6c638c061af4edd2d230",
+                                                    "size":  9336803
                                                 }
                               },
-                    "notes":  "Sincronização da lista: mostra canais lentos e fora do ar, e as setas pulam os que estão fora. Troca de canal mais leve."
+                    "notes":  "Aplica lista limpa de 344 canais sobre v0.4.7"
                 }
 }
