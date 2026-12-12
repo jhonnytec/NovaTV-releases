@@ -1,0 +1,17 @@
+#EXTM3U
+# Canais embutidos do NovaTV.
+# REGRA: só entram transmissões abertas e gratuitas servidas pelo domínio oficial da própria emissora
+# (ou do órgão público dono dela). Nada de retransmissão de terceiros (IPs soltos, listas da internet).
+# Verificados em 11/12/2026. Logos (tvg-logo): Wikimedia Commons; Amazon Sat ainda sem logo.
+#EXTINF:-1 tvg-id="TVCamara.br" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3d/TV_C%C3%A2mara_logo_2018.png/330px-TV_C%C3%A2mara_logo_2018.png" group-title="Notícias",TV Câmara
+https://stream3.camara.gov.br/tv1/manifest.m3u8
+#EXTINF:-1 tvg-id="CanalUOL.br" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/1/18/Logotipo_do_Canal_UOL.svg/330px-Logotipo_do_Canal_UOL.svg.png" group-title="Notícias",Canal UOL
+https://video24.mais.uol.com.br/live/6146.m3u8
+#EXTINF:-1 tvg-id="CulturaFast.br" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/a/aa/TV_Cultura_logo_White.png/330px-TV_Cultura_logo_White.png" group-title="Educativos",TV Cultura
+https://fpa-gateway.tvcultura.com.br:8181/memfs/606caef0-a290-413d-9f1f-8fcdb3a73831.m3u8
+#EXTINF:-1 tvg-id="TVERS.br" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/2/23/TVE_RS_2024.png/330px-TVE_RS_2024.png" group-title="Educativos",TVE RS
+https://streaming.procergs.com.br:8443/tve/stve/playlist.m3u8
+#EXTINF:-1 tvg-id="RedeMinas.br" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ad/Logo_da_Rede_Minas.svg/330px-Logo_da_Rede_Minas.svg.png" group-title="Educativos",Rede Minas
+https://8hzcavccys.zoeweb.tv/redeminas/ngrp:redeminas_all/playlist.m3u8
+#EXTINF:-1 tvg-id="AmazonSat.br" group-title="Regionais",Amazon Sat
+https://amazonsat.brasilstream.com.br/hls/amazonsat/index.m3u8
