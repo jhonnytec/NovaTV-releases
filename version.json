@@ -1,14 +1,14 @@
 {
     "android":  {
-                    "version":  "0.4.9",
-                    "versionCode":  13,
+                    "version":  "0.4.10",
+                    "versionCode":  14,
                     "files":  {
                                   "universal":  {
-                                                    "url":  "https://github.com/jhonnytec/NovaTV-releases/releases/download/android-0.4.9/NovaTV-0.4.9.apk",
-                                                    "sha256":  "9007670c073cfc4d2984200df09b2fbe5a309f6bf3bc1da7909de49d11803352",
-                                                    "size":  9342728
+                                                    "url":  "https://github.com/jhonnytec/NovaTV-releases/releases/download/android-0.4.10/NovaTV-0.4.10.apk",
+                                                    "sha256":  "bff83800d17f53ec9e7df5cce0f31dd2285781f4eaaaf0a3044b62a918a6221d",
+                                                    "size":  9342725
                                                 }
                               },
-                    "notes":  "DNS seguro 1.1.1.1 (o mesmo do WARP) e conexão reaproveitada: canais abrem mais rápido. Lista com os canais oficiais."
+                    "notes":  "Agora dá para colar o link direto de um canal (ex.: .m3u8 de uma emissora) em Avançado \u003e Lista M3U e ele toca."
                 }
 }
