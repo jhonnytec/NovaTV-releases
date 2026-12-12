@@ -1,14 +1,14 @@
 {
     "android":  {
-                    "version":  "0.4.10",
-                    "versionCode":  14,
+                    "version":  "0.4.11",
+                    "versionCode":  15,
                     "files":  {
                                   "universal":  {
-                                                    "url":  "https://github.com/jhonnytec/NovaTV-releases/releases/download/android-0.4.10/NovaTV-0.4.10.apk",
-                                                    "sha256":  "bff83800d17f53ec9e7df5cce0f31dd2285781f4eaaaf0a3044b62a918a6221d",
-                                                    "size":  9342725
+                                                    "url":  "https://github.com/jhonnytec/NovaTV-releases/releases/download/android-0.4.11/NovaTV-0.4.11.apk",
+                                                    "sha256":  "5282043be79ab423a3f6953dd0e3a624f6bfe55f995f0760d5b79af703a081f3",
+                                                    "size":  9359248
                                                 }
                               },
-                    "notes":  "Agora dá para colar o link direto de um canal (ex.: .m3u8 de uma emissora) em Avançado \u003e Lista M3U e ele toca."
+                    "notes":  "Novo: em Avançado \u003e Lista M3U, \u0027Enviar do celular ou PC\u0027 manda um arquivo .m3u ou um link pelo navegador do celular. Corrige listas .m3u que abriam como um canal só."
                 }
 }
