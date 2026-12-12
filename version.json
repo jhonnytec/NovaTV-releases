@@ -1,14 +1,14 @@
 {
     "android":  {
-                    "version":  "0.4.11",
-                    "versionCode":  15,
+                    "version":  "0.4.12",
+                    "versionCode":  16,
                     "files":  {
                                   "universal":  {
-                                                    "url":  "https://github.com/jhonnytec/NovaTV-releases/releases/download/android-0.4.11/NovaTV-0.4.11.apk",
-                                                    "sha256":  "5282043be79ab423a3f6953dd0e3a624f6bfe55f995f0760d5b79af703a081f3",
-                                                    "size":  9359248
+                                                    "url":  "https://github.com/jhonnytec/NovaTV-releases/releases/download/android-0.4.12/NovaTV-0.4.12.apk",
+                                                    "sha256":  "fddf9bf9bcfef59341ef81841232ab6003b2d611aea12e4c9600004a9294ad41",
+                                                    "size":  9359249
                                                 }
                               },
-                    "notes":  "Novo: em Avançado \u003e Lista M3U, \u0027Enviar do celular ou PC\u0027 manda um arquivo .m3u ou um link pelo navegador do celular. Corrige listas .m3u que abriam como um canal só."
+                    "notes":  "Corrige o botão \u0027Abrir arquivo do aparelho\u0027 em TV box com Android 13 ou mais novo: agora abre o gerenciador de arquivos e carrega a lista .m3u."
                 }
 }
