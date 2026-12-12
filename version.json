@@ -1,14 +1,14 @@
 {
     "android":  {
-                    "version":  "0.4.8",
-                    "versionCode":  12,
+                    "version":  "0.4.9",
+                    "versionCode":  13,
                     "files":  {
                                   "universal":  {
-                                                    "url":  "https://github.com/jhonnytec/NovaTV-releases/releases/download/android-0.4.8/NovaTV-0.4.8.apk",
-                                                    "sha256":  "db8a978b9cf498d53c58243c5c2981ca8e4ad0a827eb6c638c061af4edd2d230",
-                                                    "size":  9336803
+                                                    "url":  "https://github.com/jhonnytec/NovaTV-releases/releases/download/android-0.4.9/NovaTV-0.4.9.apk",
+                                                    "sha256":  "9007670c073cfc4d2984200df09b2fbe5a309f6bf3bc1da7909de49d11803352",
+                                                    "size":  9342728
                                                 }
                               },
-                    "notes":  "Aplica lista limpa de 344 canais sobre v0.4.7"
+                    "notes":  "DNS seguro 1.1.1.1 (o mesmo do WARP) e conexão reaproveitada: canais abrem mais rápido. Lista com os canais oficiais."
                 }
 }
