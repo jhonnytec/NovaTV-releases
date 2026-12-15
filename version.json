@@ -1,14 +1,14 @@
 {
     "android":  {
-                    "version":  "0.4.15",
-                    "versionCode":  19,
+                    "version":  "0.4.16",
+                    "versionCode":  20,
                     "files":  {
                                   "universal":  {
-                                                    "url":  "https://github.com/jhonnytec/NovaTV-releases/releases/download/android-0.4.15/NovaTV-0.4.15.apk",
-                                                    "sha256":  "c00d64acb0415bc30d9e4e054030513ed1331cafa540abe629a5245843050832",
-                                                    "size":  9441158
+                                                    "url":  "https://github.com/jhonnytec/NovaTV-releases/releases/download/android-0.4.16/NovaTV-0.4.16.apk",
+                                                    "sha256":  "bfad738c0e4bd121e6c40533ef673fcc0d913dea4e81b35734f97000b4b1dee2",
+                                                    "size":  9441164
                                                 }
                               },
-                    "notes":  "Nova aba Filmes e séries: catálogo por streaming (Netflix, Prime, Disney+...) com filtros de ano e ordem, filmes grátis que tocam no app e player completo com legenda, áudio, qualidade e velocidade."
+                    "notes":  "Nova aba Filmes e séries: catálogo por streaming (Netflix, Prime, Disney+...) com logos e filtros de ano e ordem, filmes grátis que tocam no app e player completo com legenda, áudio, qualidade e velocidade."
                 }
 }
