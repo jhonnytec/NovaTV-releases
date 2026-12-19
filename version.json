@@ -1,12 +1,12 @@
 {
     "android":  {
-                    "version":  "0.4.23",
-                    "versionCode":  27,
+                    "version":  "0.4.24",
+                    "versionCode":  28,
                     "files":  {
                                   "universal":  {
-                                                    "url":  "https://github.com/jhonnytec/NovaTV-releases/releases/download/android-0.4.23/NovaTV-0.4.23.apk",
-                                                    "sha256":  "56d9d7f10bfeb2d094bfd1e0c917bf6a658b274db8d9150d90e0231ac65e0cae",
-                                                    "size":  9457591
+                                                    "url":  "https://github.com/jhonnytec/NovaTV-releases/releases/download/android-0.4.24/NovaTV-0.4.24.apk",
+                                                    "sha256":  "def0c72f73b2b07f51d05a36453ae1892f510ba1c7c938a8f7834e338973d73d",
+                                                    "size":  9457594
                                                 }
                               }
                 }
