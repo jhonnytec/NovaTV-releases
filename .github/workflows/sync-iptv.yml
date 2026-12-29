@@ -1,0 +1,35 @@
+name: Sync iptv-org Brasil
+
+on:
+  schedule:
+    # Roda todo dia às 03:00 (horário de Brasília)
+    - cron: '0 6 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Baixar e organizar canais.m3u
+        run: python3 scripts/sync-iptv.py
+
+      - name: Publicar se houver mudanças
+        run: |
+          if git diff --quiet canais.m3u; then
+            echo "Nenhuma mudança nos canais."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add canais.m3u
+          git commit -m "chore: auto-sync and organize iptv-org BR channels"
+          git push
